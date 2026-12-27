@@ -5,21 +5,21 @@
     <item
         android:id="@+id/plus"
         android:title="+"
-        android:OrderInCategory="100"/>
+        android:orderInCategory="100"/>
     <item
         android:id="@+id/minus"
         android:title="-"
-        android:OrderInCategory="200"/>
+        android:orderInCategory="200"/>
     <item
         android:id="@+id/multipul"
         android:title="*"
-        android:OrderInCategory="300"/>
+        android:orderInCategory="300"/>
     <item
         android:id="@+id/divid"
         android:title="/"
-        android:OrderInCategory="400"/>
+        android:orderInCategory="400"/>
     <item
         android:id="@+id/cal"
         android:title="C"
-        android:OrderInCategory="500"/>
+        android:orderInCategory="500"/>
 </menu>
